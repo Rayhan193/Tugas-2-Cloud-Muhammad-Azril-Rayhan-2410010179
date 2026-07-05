@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web_html:
+    build: .
+    container_name: kontainer_html_tugas2
+    ports:
+      - "5000:80"
+    restart: always
